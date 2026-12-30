@@ -5,6 +5,8 @@ import './index.css'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import SearchBar from './components/SearchBar.jsx'
+import About from './components/About.jsx'
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -12,5 +14,6 @@ createRoot(document.getElementById('root')).render(
     <Navbar />
     <Hero />
     <SearchBar />
+    <About />
   </StrictMode>,
 )
