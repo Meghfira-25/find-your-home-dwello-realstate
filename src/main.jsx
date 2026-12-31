@@ -7,6 +7,7 @@ import Hero from './components/Hero.jsx'
 import SearchBar from './components/SearchBar.jsx'
 import About from './components/About.jsx'
 import Residences from './components/Residences.jsx'
+import Testimonials from './components/Testimonals.jsx'
 
 
 
@@ -18,5 +19,6 @@ createRoot(document.getElementById('root')).render(
     <SearchBar />
     <About />
     <Residences />
+    <Testimonials />
   </StrictMode>,
 )
