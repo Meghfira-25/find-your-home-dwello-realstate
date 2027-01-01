@@ -8,6 +8,8 @@ import SearchBar from './components/SearchBar.jsx'
 import About from './components/About.jsx'
 import Residences from './components/Residences.jsx'
 import Testimonials from './components/Testimonals.jsx'
+import Contact from './components/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
 
 
@@ -20,5 +22,7 @@ createRoot(document.getElementById('root')).render(
     <About />
     <Residences />
     <Testimonials />
+    <Contact />
+    <Footer />
   </StrictMode>,
 )
